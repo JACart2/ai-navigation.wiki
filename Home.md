@@ -1,4 +1,4 @@
-Autonomous-Navigation
+# Autonomous-Navigation
 Spring 2018: Zack Allen, Nicholas Weiland, Jordan Domsky, Alex Martin
 
 Summer 2019: Maddie Brower, Nathan Moore
@@ -11,7 +11,7 @@ Spring 2022: Jacob Bringham, Jacob McClaskey, Matthew Dim, Amber Oliver, Matty W
 
 Spring 2023:
 
-Contributions of each session
+# Contributions of each session
 The Spring 2018 course focused on building the foundation of the Autonomous Navigation code from the ground up.
 
 In Summer of 2019, Maddie Brower and Nathan Moore focused on reorganizing the existing navigation code, experimenting with Autoware, mapping, and improving simulator models.
