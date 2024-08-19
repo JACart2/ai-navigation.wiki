@@ -9,7 +9,9 @@ Spring/Summer 2020: Tyree Mitchell, Maddie Brower, Joshua Griffin
 
 Spring 2022: Jacob Bringham, Jacob McClaskey, Matthew Dim, Amber Oliver, Matty Wolfson
 
-Spring 2023: Walker Todd, Jack Posada, Zane Metz, Lorenzo Ashurst, Zach Putz, Jesse Yao
+Spring 2024: Walker Todd, Jack Posada, Zane Metz, Lorenzo Ashurst, Zach Putz, Jesse Yao
+
+Summer 2024: Martin Nester, Walker Todd
 
 # Contributions of each session
 The Spring 2018 course focused on building the foundation of the Autonomous Navigation code from the ground up.
@@ -22,4 +24,6 @@ Spring/Summer 2020 focus is to iron out many bugs from the Fall 2019 session, ma
 
 In Spring 2022, the main area of focus was to improve obstacle detection within the LIDAR's blindspot. This was solved by adding a ZED2i and running point cloud and object detection algorithms to detect obstacles of all sizes. Within this semester, we also expanded the point cloud and routing files to include the entire campus.
 
-In the Spring of 2023, the entire team focused on converting the previous system from the ROS1 version to ROS2.  This meant updating the previously written code to correspond and function with a newly made ROS2 system.  
+In the Spring of 2024, the entire team focused on converting the previous system from the ROS1 version to ROS2.  This meant updating the previously written code to correspond and function with a newly made ROS2 system.  
+
+In the Summer of 2024, the team focused on polishing up work done in the spring, adding GPS functionality, as well as implementing the entire project in docker to allow for an easier and more simplistic setup.
