@@ -26,4 +26,4 @@ In Spring 2022, the main area of focus was to improve obstacle detection within 
 
 In the Spring of 2024, the entire team focused on converting the previous system from the ROS1 version to ROS2.  This meant updating the previously written code to correspond and function with a newly made ROS2 system.  
 
-In the Summer of 2024, the team focused on polishing up work done in the spring, adding GPS functionality, as well as implementing the entire project in docker to allow for an easier and more simplistic setup.
+In the Summer of 2024, the team focused on polishing up work done in the spring, adding GPS functionality, creating a new UI, as well as implementing the entire project in docker to allow for an easier and more simplistic setup.
